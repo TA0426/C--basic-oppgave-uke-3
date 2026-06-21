@@ -73,15 +73,17 @@ psuedokode:
 
 Lag et Calculator-objekt
 
-WHILE programmet kjører:
-    Vis meny:
+WHILE programmet kjører:  
+
+    Vis meny: 
         1. Addisjon
         2. Subtraksjon
         3. Multiplikasjon
         4. Divisjon
         5. Avslutt
-
+        
     Les brukerens valg
+    
 
     Hvis brukeren velger avslutt:
         stopp programmet
